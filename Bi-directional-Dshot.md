@@ -19,7 +19,7 @@ Can be used but has issues after firmware version 16.73.
 Jesc is a paid firmware version for BLheli_s ESC's which supports Bi-directional Dshot [[https://jflight.net/index.php]]. 
 
 ##### 'Bluejay'
-Bluejay is an open source firmware for BLheli_s ESC's which supports Bi-directional Dshot [[https://github.com/mathiasvr/bluejay]]. Bluejay firmware has been used successfully for several Heliflight & Rotorflight builds. Bluejay is capable of flashing individual settings to each ESC (tail and main) which is important when using an all in one (AIO) board. Bluejay also has firmware that disables damped_light (regenerative breaking) which if left on the main motor can result in rapid yawing on throttle hold.    
+Bluejay is an open source firmware for BLheli_s ESC's which supports Bi-directional Dshot [[https://github.com/mathiasvr/bluejay]]. This firmware has been used successfully for several Heliflight & Rotorflight builds. Bluejay is capable of flashing individual settings to each ESC (tail and main) which is important when using an all in one (AIO) board. Bluejay also has firmware that disables damped_light (regenerative breaking) which if left on the main motor can result in rapid yawing on throttle hold.    
 
 Bluejay can be flashed to the ESC via betaflight passthrough. After connecting the ESC to the FC and assigning the correct resource pins open the [[online configurator|https://esc-configurator.com/]].     
 
