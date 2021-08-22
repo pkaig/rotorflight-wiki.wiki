@@ -37,7 +37,7 @@ Enable RX/TX [[Telemetry|https://github.com/betaflight/betaflight/blob/master/do
 
 Enable sonar/rangefinder support.
 
-#### 'SOFTSERIAL'
+#### `SOFTSERIAL`
 
 Enable extra [[serial|https://github.com/betaflight/betaflight/blob/master/docs/Serial.md]] ports implemented in software.
 
