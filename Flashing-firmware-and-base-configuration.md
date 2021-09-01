@@ -1,8 +1,8 @@
 ### Install Rotorflight-Configuration
-Start by downloading and installing the latest Rotorflight-configurator [[snapshot|https://github.com/rotorflight/rotorflight/wiki/Snapshots]] 
+Start by downloading and installing the latest Rotorflight-configurator [[snapshot|https://github.com/rotorflight/rotorflight/wiki/Snapshots]]. The following example is using a windows system. 
 
 ### Install Drivers
-Install the STM USB Drivers from the links (actually not sure if they all need to be loaded.....) 
+Install the STM USB Drivers from the links on the Rotorflight-configurator page. 
 
 ### Flash Firmware to FC
 
