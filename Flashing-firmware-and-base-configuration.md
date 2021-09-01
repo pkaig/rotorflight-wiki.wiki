@@ -8,7 +8,7 @@ Install the STM USB Drivers from the links (actually not sure if they all need t
 
 ![Step 1](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic1.png)
 
-Connect the flight controller to USB and click on **[Update Firmware]** then **[Load Firmware Local]**. Choose a firmware HEX file either downloaded from a [[snapshot|https://github.com/rotorflight/rotorflight/wiki/snapshot]] or compiled from the source code (## Link needed. As per heliflight3D). Make sure the target HEX is built for your flight controllers processor (e.g. STM32F411, STM32F405, STM32F722 etc)  
+Connect the flight controller to USB and click on **[Update Firmware]** then **[Load Firmware Local]**. Select the **Full Chip Erase** option from the switch. This will remove all previous configurations. Choose a firmware HEX file either downloaded from a [[snapshot|https://github.com/rotorflight/rotorflight/wiki/snapshot]] or compiled from the source code (## Link needed. As per heliflight3D). Make sure the target HEX is built for your flight controllers processor (e.g. STM32F411, STM32F405, STM32F722 etc)  
 
 ![Step 2](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic2.png)
 
@@ -31,16 +31,12 @@ Click on **[Enable Expert Mode]** to expand the list of Tabs available. Click on
 
 ![Step 6](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic6.png)
 
-Open the dump file in a text editor (e.g. notepad++). **Select all** the text and **copy**
+Select **[Load from file]** and select your dump file. This can also be done by copy and past of the text into the CLI. 
 
 ![Step 7](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic7.png)
 
-Click in the Rotorflight-configurator command line and **paste** and then **Enter**.   
-
-![Step 8](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic8.png)
-
 When the file is loaded completely type **SAVE** and **ENTER**. The FC will now reboot.
 
-![Step 9](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic9.png)
+![Step 8](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic8.png)
 
 
