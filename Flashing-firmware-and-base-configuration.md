@@ -39,4 +39,11 @@ When the file is loaded completely type **SAVE** and **ENTER**. The FC will now 
 
 ![Step 8](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic8.png)
 
+### Help.... That didn't work. Its bricked
+Ok, so after rebooting you are no longer able to connect to the FC via the USB. This can if your configuration file is not correct (USB becomes unallocated) or if you have loaded the incorrect firmware for the processor type. You can reload the firmware via the DFU (device firmware update) mode. Most flight controllers have a "boot" button or pins which are used to enter DFU mode. Generally you can just enter DFU mode by pushing the button or bridging the boot pins as you plug the USB in (while the rotorflight-configurator is open).
+    
+![Boot Pins](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic9.png)
 
+After successful DFU connection it will display at the top of the page. Click on the **[Update Firmware]** and follow the steps above to re-flash the firmware as required. 
+  
+![Boot Pins](https://github.com/pkaig/rotorflight-wiki/blob/main/Firmware%20flashing%20and%20configuring/pic10.png)
