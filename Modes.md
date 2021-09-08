@@ -1,11 +1,11 @@
-** Rotorflight Modes
+## Rotorflight Modes
 
 Each mode 
 
-*** ARM
+### ARM
 Select 
 
-*** Rescue
+### Rescue
 
 Enable Rescue mode from the tabs. Allocate the Aux channel and range to suit.
 Rescue delay configuration is through:
@@ -22,8 +22,8 @@ Rescue delay configuration is through:
 * `set rescue_boost` 
 
 
-*** Angle
+### Angle
 
 
-*** Horizon
+### Horizon
 
