@@ -8,22 +8,26 @@ Select
 ### Rescue
 
 Enable Rescue mode from the tabs. Allocate the Aux channel and range to suit.
+When activated the heli will level to the closest orientation (either upright or inverted). Collective will be applied to rapidly gain some altitude. After a delay period it will swap to a slower collective rate. If the heli is currently inverted it will now roll to upright.
+
 Rescue delay configuration is through:
-`rescue_collective`    - 0-1000. How fast the heli will raise in rescue mode (slow speed)
-`rescue_delay`         - 0-35. This is the time delay before going to slow mode. If inverted the heli will now roll to upright. Value is in seconds *10. 20 = 2s. Setting to 35 will disable the non inverted rescue so if rescuing from inverted it will stay inverted.     
-`rescue_boost`         - extra collective added to rescue_collective before delay expires (rapid mode)
 
-#### Setup rescue
-* `set rescue_delay = 0` and `set rescue_boost = 0`
-* `rescue_collective = ` Try values between 400 and 600
-* Fly the heli and see how fast the collective raises. This is your slow speed.   
-* increase or decrease to your preference (I set this to a very slow collective upwards)
-* `set rescue_delay = 10`
-* `set rescue_boost` 
+`rescue_collective`    - Values 0-1000. How fast the heli will raise in rescue mode (slow speed)
+
+`rescue_delay`         - Values 0-35. This is the time delay for rapid collective. If inverted the heli will now roll to upright. Value is in seconds *10. 20 = 2s. Setting to 35 will disable the non inverted rescue so if rescuing from inverted it will stay inverted.     
+
+`rescue_boost`         - Values 0-1000. extra collective added to rescue_collective for rapid mode.
+
+Generally the aim is to set the `rescue_collective` to very slowly gain altitude. Add a value to 'rescue_boost' so the heli rapidly gains some altitude altitude (especially if inverted) for the delay period specified. This means that after a rescue the helicopter is still quite close and visible and there is plenty of time to regain composure before regaining control.    
+
+### 6G flight modes
+There are 2 types of self leveling stabilisation modes available in Rototflight.  
+#### Horizon
+Horizon mode provides attitude stabilisation which will level the helicopter when the transmitter sticks are let go. Constant stick input is required to keep the helicopter moving  
 
 
-### Angle
+#### Angle
+Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified by `angle_level_limit`  
 
-
-### Horizon
-
+### Blackbox 
+Start and stop blackbox recording
