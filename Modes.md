@@ -3,7 +3,7 @@
 Each mode 
 
 ### ARM
-Select 
+Select Aux channel and range to Arm the flight controller. This function can also provide the ability to prevent arming of the heli unless the correct model has been selected on your transmitter (if your RX does not have this functionality). This is done by adjusting the endpoint of your AUX channel to a different value for each model and setting the ARM range to enable the FC only for that model.      
 
 ### Rescue
 
@@ -21,13 +21,11 @@ Rescue delay configuration is through:
 Generally the aim is to set the `rescue_collective` to very slowly gain altitude. Add a value to 'rescue_boost' so the heli rapidly gains some altitude altitude (especially if inverted) for the delay period specified. This means that after a rescue the helicopter is still quite close and visible and there is plenty of time to regain composure before regaining control.    
 
 ### 6G flight modes
-There are 2 types of self leveling stabilisation modes available in Rototflight. 
+There are 2 types of self leveling stabilisation modes available in Rototflight. 6G modes (unlike the normal Acro) will auto level when the transmitter sticks are released.  
  
 #### Horizon
-Horizon mode provides attitude stabilisation which will level the helicopter when the transmitter sticks are let go. Constant stick input is required to keep the helicopter moving  
+Horizon mode provides attitude stabilisation which will level the helicopter when the transmitter sticks are let go. Constant stick input is required to keep the helicopter moving. This mode   
 
 #### Angle
 Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified by `angle_level_limit`  
 
-### Blackbox 
-Start and stop blackbox recording
