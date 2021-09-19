@@ -1,6 +1,7 @@
 ## Rotorflight Modes
+ The mode selector tab enables several modes to be configured by selecting an Aux channel and range where the mode is active. Deselect "Hide unused modes" to add new modes.
 
-Each mode 
+![Modes](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Modes.png)
 
 ### ARM
 Select Aux channel and range to Arm the flight controller. This function can also provide the ability to prevent arming of the heli unless the correct model has been selected on your transmitter (if your RX does not have this functionality). This is done by adjusting the endpoint of your AUX channel to a different value for each model and setting the ARM range to enable the FC only for that model.      
@@ -24,8 +25,8 @@ Generally the aim is to set the `rescue_collective` to very slowly gain altitude
 There are 2 types of self leveling stabilisation modes available in Rototflight. 6G modes (unlike the normal Acro) will auto level when the transmitter sticks are released.  
  
 #### Horizon
-Horizon mode provides attitude stabilisation which will level the helicopter when the transmitter sticks are let go. Constant stick input is required to keep the helicopter moving. This mode   
+Horizon mode provides attitude stabilisation which will level the helicopter when the transmitter sticks are let go. Constant stick input is required to keep the helicopter moving.  
 
 #### Angle
-Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified by `angle_level_limit`  
+Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified by `angle_level_limit`.   
 
