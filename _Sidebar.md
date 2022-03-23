@@ -23,6 +23,7 @@
  - [Servos Setup](Setup-Servos)
  - [Mixer](Mixer)
  - [Modes](Modes) 
+[         Rescue mode](https://github.com/rotorflight/rotorflight/wiki/Modes#rescue) 
  - [RPM Filters](RPM-Filter)
  - [Filter Setup](Filtering)
  - [Governor Setup](Governor)
