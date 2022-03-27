@@ -38,6 +38,7 @@
 
 # Walk-throughs
  - [K110 with Play F4](K110-with-Play-F4)
+ - [Tuning and rate parameter switching](Tuning-and-rate-parameter-switching)
 
 # Various
  - [F4 and Inverted Signals](F4-and-Inverted-Signals)
