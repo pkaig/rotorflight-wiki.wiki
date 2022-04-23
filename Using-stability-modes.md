@@ -1,9 +1,47 @@
 ## Purpose
 
->  6G modes provide self stabilisation 
+>  6G modes provide self stabilisation/leveling of the helicopter when the sticks are moved to the centre. This is the opposite to the standard Acro mode (used for aerobatics and 3D) which will continue to rotate after sticks are centered and is inherently unstable. These modes are generally used for beginners or those wanting more of a drone feel to their helicopter. 6G modes do not provide position fixing as found with GPS systems so will drift around in the wind.    
 
 ## Aim
-To configure a 3 position switch (SwC) to select between Stability modes. In addition we will configure the two variable dials   
+In this example we will configure a 3 position switch (SwC) to select between Stability modes. With the SwC fully down we will have ***Acro*** mode, SwC in the centre will be ***Horizon*** Mode and in the fully up position we will enable ***Angle*** mode.    
 
 ### Configure the Tx
 We need to assign a spare channel to your 3 position switch (SwC) (can be any channel or switch). 
+
+**NOTE** This example shows the process for EdgeTx (same for OpenTX) but is really the same process for any transmitter.
+
+**Step 1:** Assign Ch8 to the SwC in the **Mixers** tab
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_1.png" width=900></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_1.png)
+
+### Configure flight controller
+
+**Step 2:** looking at the channels in the **receiver** tab we can see that Aux3 is the eight channel. This matches our TX assignment from step 1.  Confirm the 3 position switch changes the value seen on Aux3,  
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_2.png) 
+   
+**Step 3:** 
+- Go to the **Modes** tab. Disable hide unused modes if nothing is visible.
+- Chose the Horizon Mode. Enter AUX3 in the channel and adjust the range to cover the middle section of the control channel as shown in the picture below. 
+- Chose the Angle Mode. Enter Aux3 in the channel and adjust the range to cover the top section of the control range as shown in the pic below.
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_3.png)
+
+**Step 4:** Test and confirm the switch position enables and disables modes as required These values are added to the Profile so will result in (e.g. SwC down = No mode active = Acro, SwC middle = Horizon Mode, SwC up = Angle Mode).     
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_4.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_4.png)
+
+### Calibrating stability modes
+#### ## Warning ## - do not use your transmitter trims!!
+Your Roll, Pitch and Yaw should all be trimmed to 1500 at centre stick always 
+
+Stability modes will try to stabilise to the calibrated flight controller level. This is rarely perfectly aligned with the actual helicopters attitude where there is no drift (least drift.... there will always be some due to wind etc). In order to calibrate this in-flight we have 3 methods  
+
+- Stick controls (needs more work)
+- via the ***Adjustments*** tab (seems to be missing)
+- via Lua (see more info [rotorflight-lua-scripts](https://github.com/rotorflight/rotorflight-lua-scripts))
+
+If your radio supports Lua scripting you can add the Rotorflight Lua Script from the latest snapshot. After loading chose Accelerometer Trims from the menu. Test fly the heli, with sticks at centre if the heli drifts Left; increase roll trim. If it is Backwards; increase pitch trim. Each time you make a change to the trims long press the wheel/roller. The Page menu should now pop up. Select Save page. Adjust trims until the heli flies hands off without any pronounced drift in any direction.    
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_5.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_5.png)
+  
