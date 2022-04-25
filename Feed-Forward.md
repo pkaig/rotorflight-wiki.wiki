@@ -16,7 +16,7 @@ In this pic the Feed-forward has been increased from the original value of zero.
 
 3.  Increase the feed-forward and again fly as above. Recheck the logs. You may have to repeat several times. The pic below shows a reasonably flat level of integral as the heli rotates in both directions. There is very little lag and the gyro tracks very close to the setpoint. This means the Feed forward is tuned. 
 
-<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_ok.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_ok.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_ok.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_ok.png)
 
 4.  Stop.. in the pic below you have gone too far. There is now too much feed-forward and the helicopter is now rotating greater than the setpoint and the integral now has to wind in the reverse direction to correct.  
 
