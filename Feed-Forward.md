@@ -23,7 +23,8 @@ In this pic the Feed-forward has been increased from the original value of zero.
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_hi.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_hi.png)
 
 
-## Without Black Box Logger (not sure we need this section??)
+## Without Black Box Logger 
+**(not sure we need this section??)**
 Ok so you don't have a Black Box logger??? We do recommend getting hold of an [OpenLager](https://github.com/rotorflight/rotorflight/wiki/Blackbox-Logging); but, if you do not have any form of logger available you can try tuning the FF by feel. It is far from ideal though and will really only be a best guess. 
 
 Generally speaking at low values of feed-forward the helicopter will be very laggy and delayed. You will feel like you are chasing the helicopter around.  As feed-forward is increased this lag will reduce and it will feel more direct and immediate. Too much and the helicopter may begin to feel "tippy".   
