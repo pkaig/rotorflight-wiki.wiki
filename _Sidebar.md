@@ -31,8 +31,8 @@
 
 # Tuning
  - [Initial Tuning](Initial-Tuning)
+ - [PI Tuning](PI-Tuning)
  - [Feed Forward](Feed-Forward)
- - [PID Tuning](PID-Tuning)
  - [Tuning on the Field with Lua Scripts](Lua-scripts)
  - [Blackbox Logging](Blackbox-Logging)
  - [Working with Blackbox Explorer](TODO)
