@@ -10,7 +10,7 @@ Looking at the picture below showing a helicopter with zero feed forward configu
 
 2.  Setup your logs. I like to plot the following parameters for each axis, with separate graphs for pitch and roll. Scale the integral up to 500%. This makes it much more visible. 
  
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_setup.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_setup.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_setup.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_setup.png)
 
 3. In this pic the feed forward has been increased from the original value of zero. The blue line (feed forward) is now providing some control. As the setpoint (yellow) increases, the integral (orange) also has to increase; however, it does not have to increase by quite as much as it did in the previous pic. The delay is also slightly reduced.  
 
