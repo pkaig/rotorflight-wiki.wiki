@@ -6,6 +6,9 @@
  - [Current Status](Status)
  - [Rotorflight Releases](Releases)
 
+# Testing and feedback
+ - [Testing Rotorflight 2](Testing-Rotorflight-2)
+
 # Getting Started
  - [Downloading Snapshots](Snapshots)
  - [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware)
